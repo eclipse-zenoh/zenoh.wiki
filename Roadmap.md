@@ -12,11 +12,10 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 - **HTTP Plugin (also used for management)**
 - *zenoh-net C API*
 - Clique Routing 
-- UDPMulticast based Discovery
+- **UDP-Multicast based Discovery**
 - Unicast brokered Discovery
 - Unicast Closure-based Discovery
 - Support for Fragmentation
 - Support for UDP/IP (TBC)
-- zenoh Rust API
 - Memory and Influx-DB Storage backends
 - DDS Plug-in for zenoh-net
