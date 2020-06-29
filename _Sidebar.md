@@ -1,4 +1,4 @@
- [Home](https://github.com/eclipse-zenoh/zenoh/wiki/zenoh)
+ [Home](https://github.com/eclipse-zenoh/zenoh/wiki)
   * [Getting Started](https://github.com/eclipse-zenoh/zenoh/wiki/Getting-Started)
   * [Roadmap](https://github.com/eclipse-zenoh/zenoh/wiki/Roadmap)
   * [Design](https://github.com/eclipse-zenoh/zenoh/wiki/Design)
