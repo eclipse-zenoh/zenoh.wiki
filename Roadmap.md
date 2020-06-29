@@ -6,7 +6,7 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 - **zenoh-net Rust API**
 - **TCP/IP Transport**
 - **Brokered Communication**
-- *Peer-to-Peer*
+- **Peer-to-Peer**
 - **Distributed Query Resolution**
 - **Dynamically loadable Plug-in API**
 - **HTTP Plugin (also used for management)**
