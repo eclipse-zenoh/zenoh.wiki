@@ -22,4 +22,6 @@ $ cargo run --release --example zn_pub_thr  1024 tcp://127.0.0.1:7447
 # Results
 Where running the above tests on a System76 Linux Laptop  with an Intel Core i7-8565U processor we get the results reported below. Please do not hesitate to contact us on [Gitter](http://gitter.im/atolab/zenoh) if you have any questions. 
 
+![](http://zenoh.io/img/perf/2020.05.24-mgs-sec.png)
 
+![](http://zenoh.io/img/perf/2020.05.24-mbps.png)
