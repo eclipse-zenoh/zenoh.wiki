@@ -10,7 +10,7 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 - **Distributed Query Resolution**
 - **Dynamically loadable Plug-in API**
 - **HTTP Plugin (also used for management)**
-- *zenoh-net C API*
+- *zenoh-net ffi C API*
 - Clique Routing 
 - **UDP-Multicast based Discovery**
 - Unicast brokered Discovery
