@@ -1,6 +1,7 @@
 At the present stage most of our effort is into the Rust rewrite of zenoh, which is currently incubated on the [rust-master branch](https://github.com/eclipse-zenoh/zenoh/tree/rust-master).
 
-## Next Milestone
+# Milestone Features
+## July 2020 
 Our next milestone in terms of development will be toward the end of July 2020. By then we should have a rust version of zenoh that has the following features -- **items in bold** text are already **completed**, those in *italic* are almost done, the rest is being worked out on the [rust-master branch](https://github.com/eclipse-zenoh/zenoh/tree/rust-master).
 
 - **zenoh-net Rust API**
@@ -10,12 +11,30 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 - **Distributed Query Resolution**
 - **Dynamically loadable Plug-in API**
 - **HTTP Plugin (also used for management)**
-- *zenoh-net ffi C API*
-- Clique Routing 
+- **REST API**
+- *zenoh-net ffi*
+- *C API*
+- *Clique Routing*
 - **UDP-Multicast based Discovery**
-- Unicast brokered Discovery
+- Unicast brokered Discovery for peer-to-peer communication
 - Unicast Closure-based Discovery
-- Support for Fragmentation
+- *Support for Fragmentation*
 - Support for UDP/IP (TBC)
-- Memory and Influx-DB Storage backends
+- Memory Storage backend
+- Influx-DB Storage backend
 - DDS Plug-in for zenoh-net
+
+## September 2020
+We are starting to discuss and gather feedback on the features that will make it on the September 2020 milestone. Feel free to comment and contribute either through the [zenoh Gitter Account](https://gitter.im/atolab/zenoh) or by commenting this page. 
+
+- Support for TLS 
+- Support for DTLS (?)
+- Authentication and Access Control -- constrain access to specific set of keys to given identities.   
+- Python API
+- Go-Lang API
+- Java API
+
+## Later 
+Below is a list of features we plan to have, but for which we have not yet decided the milestone.
+-  [iceOryx](https://github.com/eclipse/iceoryx) Integration
+- File System Storage Backend
