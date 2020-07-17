@@ -5,6 +5,7 @@ At the present stage most of our effort is into the Rust rewrite of zenoh, which
 Our next milestone in terms of development will be toward the end of July 2020. By then we should have a rust version of zenoh that has the following features -- **items in bold** text are already **completed**, those in *italic* are almost done, the rest is being worked out on the [rust-master branch](https://github.com/eclipse-zenoh/zenoh/tree/rust-master).
 
 - **zenoh-net Rust API**
+- *zenoh Rust API*
 - **TCP/IP Transport**
 - **Brokered Communication**
 - **Peer-to-Peer**
@@ -19,8 +20,7 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 - Unicast brokered Discovery for peer-to-peer communication
 - Unicast Closure-based Discovery
 - *Support for Fragmentation*
-- Support for UDP/IP (TBC)
-- Memory Storage backend
+- *Memory Storage backend*
 - Influx-DB Storage backend
 - DDS Plug-in for zenoh-net
 
@@ -29,6 +29,7 @@ We are starting to discuss and gather feedback on the features that will make it
 
 - Support for TLS 
 - Support for DTLS (?)
+- Support for UDP/IP 
 - Authentication and Access Control -- constrain access to specific set of keys to given identities.   
 - Python API
 - Go-Lang API
