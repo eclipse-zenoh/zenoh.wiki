@@ -34,6 +34,7 @@ We are starting to discuss and gather feedback on the features that will make it
 - DDS Plug-in for zenoh-net
 - Unicast brokered Discovery for peer-to-peer communication
 - Unicast Closure-based Discovery
+- Storage Interceptors
 
 ## Later 
 Below is a list of features we plan to have, but for which we have not yet decided the milestone.
