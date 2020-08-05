@@ -44,7 +44,7 @@ $ cargo run --release --example zn_pub_thr 1024 -l udp/0.0.0.0:0
 
 NOTE 1: Be aware that by using UDP as transport protocol some of the messages could go lost since no retransmission mechanism, nor congestion control, is implemented in Zenoh yet. Reliability in Zenoh is currently _under development_. The status of the Zenoh roadmap can be checked [here](https://github.com/eclipse-zenoh/zenoh/wiki/Roadmap). 
 
-NOTE 2: In case of using UDP in high-throughput scenarios, it is recommended to set the UDP buffer size on the host to a reasonable size. Usually, default values for UDP buffers size are undersized. Setting UDP buffers on the host to a size of 4M can be considered as a safe choice. Usually, on Linux systems this could be achieved by executing the following commands:
+NOTE 2: In case of using UDP in high-throughput scenarios, it is recommended to set the UDP buffer size on the host to a reasonable size. Usually, default values for UDP buffers are undersized. Setting UDP buffers on the host to a size of 4M can be considered as a safe choice. Usually, on Linux systems this could be achieved by executing the following commands:
 ```
 $ sysctl -w net.core.rmem_max=4194304
 $ sysctl -w net.core.rmem_default=4194304
