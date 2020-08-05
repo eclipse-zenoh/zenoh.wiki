@@ -1,26 +1,57 @@
 The [**Zenoh**](http://zenoh.io) distribution includes simple tests to check the performance. We recommend you take a look at these examples, and appreciate that to ensure we deliver numbers that are close to what an user can experiment on similar hardware, we use the most user-friendly API to write these tests. In other terms, we do not play tricks trying to write convoluted or exotic code to gain performance. We write these tests as you should for usability and maintainability. 
 
-# Building and Running Performance Tests
+# Checkout Zenoh
+
 ```
 $ git clone git@github.com:eclipse-zenoh/zenoh.git
 $ cd zenoh 
 $ git checkout rust-master
+```
+
+# Build targets
+Zenoh can be built via [cargo](https://doc.rust-lang.org/cargo/) as shown below.
+
+NOTE: in order to properly test the performance, Zenoh needs to be compiled in _release_ mode.
+Remember to invoke cargo with the ```--release``` parameter when building.
+```
 $ cargo build --release
 $ cargo build --release --examples
+```
 
-# then run the throughput benchmark
+# Run performance tests
+NOTE: Remember to invoke cargo with the ```--release``` parameter when running the performance tests.
 
+## TCP as transport protocol
+By default Zenoh operates over TCP. To run TCP  
+```
 # run the subscriber
 $ cargo run --release --example zn_sub_thr 
 
-# run the publisher with <payload size> (1024 below) and locator 
-# the locator will become optional  once  the rust version will also support  zenoh scouting 
+# run the publisher with <payload size> (1024 below)
+$ cargo run --release --example zn_pub_thr 1024
+```
 
-$ cargo run --release --example zn_pub_thr  1024 tcp://127.0.0.1:7447
+## UDP as transport protocol
+Zenoh can also operate over UDP.
+
+```
+# run the subscriber and listen (i.e., accept connections) on an OS-assigned UDP port
+$ cargo run --release --example zn_sub_thr -- -l udp/0.0.0.0:0
+
+# run the publisher with <payload size> (1024 below) and listen on an OS-assigned UDP port
+$ cargo run --release --example zn_pub_thr 1024 -l udp/0.0.0.0:0
+```
+
+NOTE 1: Be aware that by using UDP as transport protocol some of the messages could go lost since no retransmission mechanism, nor congestion control, is implemented in Zenoh yet. Reliability in Zenoh is currently _under development_. The status of the Zenoh roadmap can be checked [here](https://github.com/eclipse-zenoh/zenoh/wiki/Roadmap). 
+
+NOTE 2: In case of using UDP in high-throughput scenarios, it is recommended to set the UDP buffer size on the host to a reasonable size. Usually, default values for UDP buffers size are undersized. Setting UDP buffers on the host to a size of 4M can be considered as a safe choice. Usually, on Linux systems this could be achieved by executing the following commands:
+```
+$ sysctl -w net.core.rmem_max=4194304
+$ sysctl -w net.core.rmem_default=4194304
 ```
 
 # Results
-Where running the above tests on a System76 Linux Laptop  with an Intel Core i7-8565U processor we get the results reported below. Please do not hesitate to contact us on [Gitter](http://gitter.im/atolab/zenoh) if you have any questions. 
+The results reported below refer to Zenoh operating over TCP on a System76 Linux Laptop with an Intel Core i7-8565U processor. Please do not hesitate to contact us on [Gitter](http://gitter.im/atolab/zenoh) if you have any questions. 
 
 ![](http://zenoh.io/img/perf/2020.05.24-mgs-sec.png)
 
