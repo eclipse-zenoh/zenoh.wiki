@@ -22,7 +22,7 @@ $ cargo build --release --examples
 NOTE: Remember to invoke cargo with the ```--release``` parameter when running the performance tests.
 
 ## TCP as transport protocol
-By default Zenoh operates over TCP. To run TCP  
+By default Zenoh operates over TCP to transmit data. Zenoh scouting will take care of autonomously establishing Zenoh sessions to discovered peers.
 ```
 # run the subscriber
 $ cargo run --release --example zn_sub_thr 
@@ -32,7 +32,7 @@ $ cargo run --release --example zn_pub_thr 1024
 ```
 
 ## UDP as transport protocol
-Zenoh can also operate over UDP.
+Zenoh can also operate over UDP by explicitly providing the Zenoh locator to listen on. Zenoh scouting will take care of autonomously establishing Zenoh sessions to discovered peers.
 
 ```
 # run the subscriber and listen (i.e., accept connections) on an OS-assigned UDP port
