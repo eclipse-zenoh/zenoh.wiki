@@ -24,9 +24,10 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 ## September 2020
 We are starting to discuss and gather feedback on the features that will make it on the September 2020 milestone. Feel free to comment and contribute either through the [zenoh Gitter Account](https://gitter.im/atolab/zenoh) or by commenting this page. 
 
+- **UDP/IP transport**
+- Support for reliability
 - Support for TLS 
 - Support for DTLS (?)
-- Support for UDP/IP 
 - Authentication and Access Control -- constrain access to specific set of keys to given identities.   
 - Python API
 - Go-Lang API
