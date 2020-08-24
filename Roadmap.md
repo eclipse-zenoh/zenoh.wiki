@@ -16,7 +16,7 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 - **Clique Routing**
 - **UDP-Multicast based Discovery**
 - **Support for Fragmentation**
-- **UDP/IP transport (Best effort only) **
+- **UDP/IP transport (Best effort only)**
 - **Memory Storage backend**
 - **zenoh-net ffi**
 
