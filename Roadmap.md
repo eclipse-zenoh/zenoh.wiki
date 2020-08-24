@@ -16,15 +16,16 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 - **Clique Routing**
 - **UDP-Multicast based Discovery**
 - **Support for Fragmentation**
-- *Memory Storage backend*
-- *zenoh-net ffi*
-- *C API*
-- Influx-DB Storage backend
+- **UDP/IP transport (Best effort only) **
+- **Memory Storage backend**
+- **zenoh-net ffi**
+
 
 ## September 2020
 We are starting to discuss and gather feedback on the features that will make it on the September 2020 milestone. Feel free to comment and contribute either through the [zenoh Gitter Account](https://gitter.im/atolab/zenoh) or by commenting this page. 
 
 - **UDP/IP transport**
+- *C API*
 - Support for reliability
 - Support for TLS 
 - Support for DTLS (?)
@@ -35,6 +36,7 @@ We are starting to discuss and gather feedback on the features that will make it
 - DDS Plug-in for zenoh-net
 - Unicast brokered Discovery for peer-to-peer communication
 - Unicast Closure-based Discovery
+- Influx-DB Storage backend
 - Storage Interceptors
 
 ## Later 
