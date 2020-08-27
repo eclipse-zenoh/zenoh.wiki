@@ -29,6 +29,8 @@ We are starting to discuss and gather feedback on the features that will make it
 - Python API
 - Go-Lang API
 - Java API
+
+### Microcontroller Support
 - zenoh-tiny
 
 ### Routing
@@ -39,9 +41,10 @@ We are starting to discuss and gather feedback on the features that will make it
 - **UDP/IP transport**
 - Reliability for best-effort transports
 
-### Storages
+### Storages & Backends
 - Storage Interceptors
 - Influx-DB Storage backend
+- File System Storage Backend
 
 ### Connectors
 - DDS Plug-in for zenoh-net
@@ -59,4 +62,3 @@ We are starting to discuss and gather feedback on the features that will make it
 ## Later 
 Below is a list of features we plan to have, but for which we have not yet decided the milestone.
 -  [iceOryx](https://github.com/eclipse/iceoryx) Integration
-- File System Storage Backend
