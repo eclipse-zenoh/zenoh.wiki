@@ -19,7 +19,7 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 - **UDP/IP transport (Best effort only)**
 - **Memory Storage backend**
 - **zenoh-net ffi**
-
+- **UDP/IP transport**
 
 ## September 2020
 We are starting to discuss and gather feedback on the features that will make it on the September 2020 milestone. Feel free to comment and contribute either through the [zenoh Gitter Account](https://gitter.im/atolab/zenoh) or by commenting this page. 
@@ -38,8 +38,8 @@ We are starting to discuss and gather feedback on the features that will make it
 - Unicast Closure-based Discovery
 
 ### Transports
-- **UDP/IP transport**
-- Reliability for best-effort transports
+- Best effort Channel mapping to Best Effort Transport 
+- Dropping strategy for reliable channel
 
 ### Storages & Backends
 - File System Storage Backend
@@ -53,11 +53,16 @@ We are starting to discuss and gather feedback on the features that will make it
 
 ## October 2020
 
+### Transport
+- Reliability for best-effort transports
+- Support for TLS 
+
+
+
 ### Storages & Backends
 - RDBMS Backend
 
 ### Security
-- Support for TLS 
 - Support for DTLS (?)
 - Authentication and Access Control -- constrain access to specific set of keys to given identities.   
 
