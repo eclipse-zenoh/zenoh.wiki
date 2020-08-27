@@ -24,20 +24,37 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 ## September 2020
 We are starting to discuss and gather feedback on the features that will make it on the September 2020 milestone. Feel free to comment and contribute either through the [zenoh Gitter Account](https://gitter.im/atolab/zenoh) or by commenting this page. 
 
-- **UDP/IP transport**
+### APIs
 - *C API*
-- Support for reliability
-- Support for TLS 
-- Support for DTLS (?)
-- Authentication and Access Control -- constrain access to specific set of keys to given identities.   
 - Python API
 - Go-Lang API
 - Java API
-- DDS Plug-in for zenoh-net
+- zenoh-tiny
+
+### Routing
 - Unicast brokered Discovery for peer-to-peer communication
 - Unicast Closure-based Discovery
-- Influx-DB Storage backend
+
+### Transports
+- **UDP/IP transport**
+- Reliability for best-effort transports
+
+### Storages
 - Storage Interceptors
+- Influx-DB Storage backend
+
+### Connectors
+- DDS Plug-in for zenoh-net
+
+
+
+## October 2020
+
+### Security
+- Support for TLS 
+- Support for DTLS (?)
+- Authentication and Access Control -- constrain access to specific set of keys to given identities.   
+
 
 ## Later 
 Below is a list of features we plan to have, but for which we have not yet decided the milestone.
