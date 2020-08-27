@@ -42,9 +42,9 @@ We are starting to discuss and gather feedback on the features that will make it
 - Reliability for best-effort transports
 
 ### Storages & Backends
+- File System Storage Backend
 - Storage Interceptors
 - Influx-DB Storage backend
-- File System Storage Backend
 
 ### Connectors
 - DDS Plug-in for zenoh-net
@@ -52,6 +52,9 @@ We are starting to discuss and gather feedback on the features that will make it
 
 
 ## October 2020
+
+### Storages & Backends
+- RDBMS Backend
 
 ### Security
 - Support for TLS 
