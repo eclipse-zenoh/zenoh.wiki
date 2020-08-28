@@ -38,7 +38,7 @@ We are starting to discuss and gather feedback on the features that will make it
 - Unicast Closure-based Discovery
 
 ### Transports
-- Best effort Channel mapping to Best Effort Transport 
+- **Best effort Channel mapping to Best Effort Transport**
 - Dropping strategy for reliable channel
 
 ### Storages & Backends
