@@ -31,7 +31,7 @@ We are starting to discuss and gather feedback on the features that will make it
 - Java API
 
 ### Microcontroller Support
-- zenoh-tiny
+- zenoh-quarks
 
 ### Routing
 - Unicast brokered Discovery for peer-to-peer communication
