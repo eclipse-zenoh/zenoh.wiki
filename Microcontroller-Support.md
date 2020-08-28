@@ -1,0 +1,1 @@
+As part of the new version of zenoh, we will also be releasing a C-version for running on bare-metal micro-controllers. 
