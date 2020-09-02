@@ -56,3 +56,7 @@ The results reported below refer to Zenoh operating over TCP on a System76 Linux
 ![](http://zenoh.io/img/perf/2020.05.24-mgs-sec.png)
 
 ![](http://zenoh.io/img/perf/2020.05.24-mbps.png)
+
+# Note
+
+During ours tests we discovered that our machines were equipped with Intel i219 Ethernet cards. Apparently, these cards suffer some performance issues under heavy TCP load and recent versions of the Linux kernel. If you happen to use the same cards when testing Zenoh, you might want to look at this [workaround](https://docs.hetzner.com/robot/dedicated-server/troubleshooting/performance-intel-i218-nic/) to mitigate the performance degradation.
