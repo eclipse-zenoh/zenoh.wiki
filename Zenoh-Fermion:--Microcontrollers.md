@@ -11,4 +11,11 @@ Change is the only constant in life. Not sure if you realise, technically we *ch
 As we are close to finalise the new version or [zenoh](https://github.com/eclipse-zenoh/zenoh/tree/rust-master), which beside to some nice improvements at a protocol level includes a full rewrite in **Rust** we are also about to evolve our approach to embedded targets.
 
 # Zenoh on Embedded Targets
-- TODO
+
+The new version of zenoh is written in Rust and exposes C-APIs through the [zenoh-ffi](https://github.com/eclipse-zenoh/zenoh/tree/rust-master/zenoh-ffi) crate. As a consequence this already allows to support all embedded platforms that support Rust-std [see here](https://doc.rust-lang.org/nightly/rustc/platform-support.html) for both C and Rust programmers -- all of this without doing anything special
+
+The question is now what to do for platforms that do not support Rust std, in other terms what to do for those environment that either support **Rust [no_std](https://doc.rust-lang.org/1.7.0/book/no-stdlib.html)** or that do not support Rust at all? 
+
+To target these environments, we have decided to keep [zenoh-c](https://github.com/eclipse-zenoh/zenoh-c) and evolve it to support the new version of the protocol along with a few more aspects relevant for extremely constrained environments, such as the ability to reference resource mapping while opening a session. This allows a small client to avoid any resource, publisher or subscriber declaration, thus further reducing the bandwidth and battery usage.
+
+To make it clear that [zenoh-c](https://github.com/eclipse-zenoh/zenoh-c) is no more just the C client for zenoh, we'll rename it into **zenoh-pico**
