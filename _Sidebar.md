@@ -5,5 +5,5 @@
   * [Design](https://github.com/eclipse-zenoh/zenoh/wiki/Design)
     * [Protocol](https://github.com/eclipse-zenoh/zenoh/wiki/Protocol)
     * [Plugin API](https://github.com/eclipse-zenoh/zenoh/wiki/Plugin)
-    * [Micro-Controllers](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh-on-Microcontrollers)
+    * [Micro-Controllers](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh--For-Microcontrollers)
     * [DDS Connector](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh's-DDS-Connector)
