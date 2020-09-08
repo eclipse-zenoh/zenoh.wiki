@@ -31,7 +31,7 @@ We are starting to discuss and gather feedback on the features that will make it
 - Java API
 
 ### Microcontroller Support
-- [zenoh-quarks](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh-on-Microcontrollers)
+- [zenoh-pico](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh--For-Microcontrollers)
 
 ### Routing
 - Unicast brokered Discovery for peer-to-peer communication
