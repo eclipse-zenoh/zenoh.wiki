@@ -4,6 +4,8 @@ The Data Distribution Service (DDS) is a standard for data-centric publish subsc
 ## Robot Swarms and Edge Robotics
 As mentioned above, ROS2 has adopted DDS as the mechanism to exchange data between nodes within and potentially across a robot. That said, due to some of the very core assumptions at the foundations of the DDS wire-protocol, beside the fact that it  leverage UDP/IP multicast for communication,  it is not so straightforward to scale DDS communication over a WAN or across multiple LANs.  Zenoh, on the other hand was designed since its inception to operate at Internet Scale.  
 
+![zenoh-plugin-dds](http://zenoh.io/img/wiki/zenoh-plugin-dds.png)
+
 Thus, the main motivations to have a **DDS connector** for **zenoh** are:
 
 - Facilitate the interconnection of robot swarms.
