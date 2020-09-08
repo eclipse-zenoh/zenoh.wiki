@@ -19,5 +19,5 @@ This plugin, will essentially:
 - Route the data produced by discovered DDS writers to data to matching entities.
 
 ### Mapping DDS to zenoh 
-The mapping between DDS and zenoh is rather straightforward. Given a DDS Reader for topic ```A``` in a given partition ```P``` with a set of QoS ```Q```, then the equivalent zenoh resource will be named as ```P/A/*```.
+The mapping between DDS and zenoh is rather straightforward. Given a DDS Reader/Writer for topic ```A``` in a given partition ```P``` with a set of QoS ```Q```, then the equivalent zenoh resource will be named as ```P/A/*```. On the other hand actual writes will be on the resource ```P/A/sample-key-hash``` as this allows for zenoh subscriber to easily subscribe to just a specific Topic instance, a set of them or of all of them.  
 
