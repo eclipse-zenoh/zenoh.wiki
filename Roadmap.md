@@ -39,7 +39,7 @@ We are starting to discuss and gather feedback on the features that will make it
 
 ### Transports
 - **Best effort Channel mapping to Best Effort Transport**
-- Dropping strategy for reliable channel
+- **Dropping strategy for reliable channel**
 
 ### Storages & Backends
 - File System Storage Backend
