@@ -21,3 +21,6 @@ This plugin, will essentially:
 ### Mapping DDS to zenoh 
 The mapping between DDS and zenoh is rather straightforward. Given a DDS Reader/Writer for topic ```A``` in a given partition ```P``` with a set of QoS ```Q```, then the equivalent zenoh resource will be named as ```P/A/*```. On the other hand actual writes will be on the resource ```P/A/sample-key-hash``` as this allows for zenoh subscriber to easily subscribe to just a specific Topic instance, a set of them or of all of them.  
 
+
+## Trying it Out
+Zenoh's DDS Plugin is available on the [zenoh-plugin-dds](https://github.com/eclipse-zenoh/zenoh-plugin-dds) repository. Take a look at the repository readme to learn how to get started.
