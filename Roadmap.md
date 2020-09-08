@@ -47,7 +47,7 @@ We are starting to discuss and gather feedback on the features that will make it
 - Influx-DB Storage backend
 
 ### Connectors
-- DDS Plug-in for zenoh-net
+- [DDS Plug-in for zenoh-net](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh-DDS-Plugin)
 
 
 
