@@ -56,14 +56,13 @@ We are starting to discuss and gather feedback on the features that will make it
 ### Transport
 - Reliability for best-effort transports
 - Support for TLS 
-
+- Support for DTLS (?)
 
 
 ### Storages & Backends
 - RDBMS Backend
 
 ### Security
-- Support for DTLS (?)
 - Authentication and Access Control -- constrain access to specific set of keys to given identities.   
 
 
