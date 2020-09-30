@@ -25,33 +25,32 @@ Our next milestone in terms of development will be toward the end of July 2020. 
 We are starting to discuss and gather feedback on the features that will make it on the September 2020 milestone. Feel free to comment and contribute either through the [zenoh Gitter Account](https://gitter.im/atolab/zenoh) or by commenting this page. 
 
 ### APIs
-- *C API*
-- Python API
-- Go-Lang API
-- Java API
+- **C API**
+- **Python API**
 
 ### Microcontroller Support
-- [zenoh-pico](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh--For-Microcontrollers)
+- *[zenoh-pico](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh--For-Microcontrollers)*
 
 ### Routing
-- Unicast brokered Discovery for peer-to-peer communication
-- Unicast Closure-based Discovery
+- *Unicast brokered Discovery for peer-to-peer communication*
+- *Unicast Closure-based Discovery*
 
 ### Transports
 - **Best effort Channel mapping to Best Effort Transport**
 - **Dropping strategy for reliable channel**
 
 ### Storages & Backends
-- File System Storage Backend
 - Storage Interceptors
-- Influx-DB Storage backend
 
 ### Connectors
-- [DDS Plug-in for zenoh-net](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh's-DDS-Connector)
-
+- *[DDS Plug-in for zenoh-net](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh's-DDS-Connector)*
 
 
 ## October 2020
+
+### APIs
+- Go-Lang API
+- Java API
 
 ### Transport
 - Reliability for best-effort transports
@@ -60,6 +59,8 @@ We are starting to discuss and gather feedback on the features that will make it
 
 
 ### Storages & Backends
+- File System Storage Backend
+- Influx-DB Storage backend
 - RDBMS Backend
 
 ### Security
