@@ -28,13 +28,6 @@ We are starting to discuss and gather feedback on the features that will make it
 - **C API**
 - **Python API**
 
-### Microcontroller Support
-- *[zenoh-pico](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh--For-Microcontrollers)*
-
-### Routing
-- *Unicast brokered Discovery for peer-to-peer communication*
-- *Unicast Closure-based Discovery*
-
 ### Transports
 - **Best effort Channel mapping to Best Effort Transport**
 - **Dropping strategy for reliable channel**
@@ -47,7 +40,32 @@ We are starting to discuss and gather feedback on the features that will make it
 
 
 ## October 2020
+- **Rust Based zenoh beta release** 
+- **Unified configuration for zenoh-net and zenoh**
+- **Multiplatform CI**
+- **API Documentation for Rust Release**
+- **Updated zenoh.io**
 
+## November 2020
+### Microcontroller Support
+- *[zenoh-pico](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh--For-Microcontrollers)*
+
+### Routing
+- *Unicast brokered Discovery for peer-to-peer communication*
+- *Unicast Closure-based Discovery*
+
+### Zero-Copy
+- *zero-copy support*
+
+### Storages & Backends
+- File System Storage Backend
+- Influx-DB Storage backend
+- RDBMS Backend
+
+### APIs
+- zenoh API for C
+ 
+## December 2020
 ### APIs
 - Go-Lang API
 - Java API
@@ -57,16 +75,5 @@ We are starting to discuss and gather feedback on the features that will make it
 - Support for TLS 
 - Support for DTLS (?)
 
-
-### Storages & Backends
-- File System Storage Backend
-- Influx-DB Storage backend
-- RDBMS Backend
-
 ### Security
 - Authentication and Access Control -- constrain access to specific set of keys to given identities.   
-
-
-## Later 
-Below is a list of features we plan to have, but for which we have not yet decided the milestone.
--  [iceOryx](https://github.com/eclipse/iceoryx) Integration
