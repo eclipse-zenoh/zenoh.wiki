@@ -45,6 +45,7 @@ We are starting to discuss and gather feedback on the features that will make it
 - **Multiplatform CI**
 - **API Documentation for Rust Release**
 - **Updated zenoh.io**
+- **Automatic Local Query Consolidation**
 
 ## November 2020
 ### Microcontroller Support
@@ -80,6 +81,9 @@ We are starting to discuss and gather feedback on the features that will make it
 - Reliability for best-effort transports
 - Support for TLS 
 - Support for DTLS (?)
+
+### Notifications
+- Add callback for relevant events on discovery, disconnections, etc.
 
 ### Security
 - Authentication and Access Control -- constrain access to specific set of keys to given identities.   
