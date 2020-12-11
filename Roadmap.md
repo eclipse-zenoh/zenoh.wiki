@@ -49,7 +49,7 @@ We are starting to discuss and gather feedback on the features that will make it
 
 ## November 2020
 ### Microcontroller Support
-- *[zenoh-pico](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh--For-Microcontrollers)*
+- **[zenoh-pico](https://github.com/eclipse-zenoh/zenoh/wiki/Zenoh--For-Microcontrollers)**
 
 ### Routing
 - *Unicast brokered Discovery for peer-to-peer communication*
@@ -59,13 +59,19 @@ We are starting to discuss and gather feedback on the features that will make it
 - *zero-copy support*
 
 ### Storages & Backends
-- File System Storage Backend
-- Influx-DB Storage backend
-- RDBMS Backend
+- **File System Storage Backend**
+- **Influx-DB Storage backend**
+
 
 ### APIs
-- zenoh API for C
- 
+- **zenoh API for C**
+
+## December 2020
+
+### Storages & Backends
+- RDBMS Backend
+
+
 ## Next
 ### Transcoding
 - Add transcoding for supported zenoh types
