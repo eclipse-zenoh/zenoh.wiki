@@ -96,3 +96,5 @@ We are starting to discuss and gather feedback on the features that will make it
 ### Security
 - Authentication and Access Control -- constrain access to specific set of keys to given identities.   
 
+### Query Body
+- Add support for query body
