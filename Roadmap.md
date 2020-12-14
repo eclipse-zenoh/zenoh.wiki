@@ -59,14 +59,16 @@ We are starting to discuss and gather feedback on the features that will make it
 - *zero-copy support*
 
 ### Storages & Backends
-- **File System Storage Backend**
-- **Influx-DB Storage backend**
-
+- **[File System Storage Backend](https://github.com/eclipse-zenoh/zenoh-backend-filesystem)**
+- **[Influx-DB Storage Backend](https://github.com/eclipse-zenoh/zenoh-backend-influxdb)**
 
 ### APIs
 - **zenoh API for C**
 
 ## December 2020
+
+### Plugins
+ - **[Web Server Plugin](https://github.com/eclipse-zenoh/zenoh-plugin-webserver)**
 
 ### Storages & Backends
 - RDBMS Backend
