@@ -1,3 +1,3 @@
-[**zenoh**](http://zenoh.io) is a protocol that unifies data in motion, data in-use, data at rest and computations. It carefully blends traditional **pub/sub** with **distributed queries**, while retaining a level of time and space efficiency that is well beyond any of the mainstream stacks.  It provides built-in support for  geo-distributed storages and distributed computations
+Additional **information** on zenoh, including **documentation** and **blog posts**, can be found on the dedicated [**website**](https://zenoh.io/).
 
-![zenoh's cute dragon](http://zenoh.io/img/zenoh-dragon.png)
+If you are looking for zenoh's **roadmap**, you can check the dedicated space [**here**](https://github.com/eclipse-zenoh/roadmap).
