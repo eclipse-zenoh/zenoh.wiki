@@ -1,3 +1,10 @@
+---
+
+**:warning:WARNING:warning:**
+You are reading the old zenoh wiki. More recent information can be found on the [zenoh website](https://zenoh.io).
+
+---
+
 ## Background
 The Data Distribution Service (DDS) is a standard for data-centric publish subscribe. Whilst DDS has been around for quite some time and has a long history of deployments in various industries, it has recently gained quite a bit of attentions thanks to its adoption by the Robotic Operating System (ROS2) -- where it is used for communication between ROS2 nodes.  
 
