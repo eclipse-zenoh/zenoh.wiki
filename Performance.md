@@ -1,3 +1,10 @@
+---
+
+**:warning:WARNING:warning:**
+You are reading the old zenoh wiki. More recent information can be found on the [zenoh website](https://zenoh.io).
+
+---
+
 The [**Zenoh**](http://zenoh.io) distribution includes simple tests to check the performance. We recommend you take a look at these examples, and appreciate that to ensure we deliver numbers that are close to what an user can experiment on similar hardware, we use the most user-friendly API to write these tests. In other terms, we do not play tricks trying to write convoluted or exotic code to gain performance. We write these tests as you should for usability and maintainability. 
 
 # Checkout Zenoh
