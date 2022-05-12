@@ -1,3 +1,10 @@
+---
+
+**:warning:WARNING:warning:**
+You are reading the old and no longer maintained zenoh wiki. More recent information can be found on the [zenoh website](https://zenoh.io).
+
+---
+
 # Background
 When we started the design of zenoh, one of the goal that we had set for us was to come up with a protocol that could run essentially on anything. Where by anything we meant that we wanted to be able to run this protocol to interconnect anything ranging from a server to an extremely constrained devices, such as an 8 bit micro-controller connected over low bandwidth/power network. Thus the first step was to design a protocol with a minimal wire-overhead -- **zenoh** has 4 bytes minimal wire overhead -- that would scale nicely without putting pressure on small devices. Once designed the protocol clearly we wanted to see how far we could get -- so we wrote  zenoh-helium ([zhe](https://github.com/atolab/zhe)). 
 
