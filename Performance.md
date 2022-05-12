@@ -1,7 +1,7 @@
 ---
 
 **:warning:WARNING:warning:**
-You are reading the old zenoh wiki. More recent information can be found on the [zenoh website](https://zenoh.io).
+You are reading the old and no longer maintained zenoh wiki. More recent information can be found on the [zenoh website](https://zenoh.io).
 
 ---
 
